@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-11T02:11:19.564592+00:00",
+  "fetched_at": "2026-12-12T02:00:08.968589+00:00",
   "source": "Dallas County Clerk \u2013 dallas.tx.publicsearch.us",
   "county": "Dallas County, TX",
   "date_range": {
-    "from": "2026-12-04",
-    "to": "2026-12-11"
+    "from": "2026-12-05",
+    "to": "2026-12-12"
   },
   "total": 0,
   "with_address": 0,
